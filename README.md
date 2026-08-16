@@ -1,2 +1,9 @@
-# physics-perimeter-site
-Public static website for Physics Perimeter. Source code remains private.
+# Physics Perimeter · 物理边界
+
+这是 Physics Perimeter 的公开静态网站仓库，只包含编译后的网页文件。
+
+- 网站源码、数据库迁移和测试保存在私有仓库中。
+- 用户账号、投稿和私密内容由 Supabase 管理，不保存在本仓库。
+- 本仓库中的 publishable key 只能在行级安全策略约束下访问公开数据，不是管理密钥。
+
+请不要直接修改编译文件。网站更新由私有源码仓库构建后发布。
